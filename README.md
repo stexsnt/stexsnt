@@ -1,5 +1,5 @@
 - 👋 Hi, I’m @stexsnt
-- 👀 I’m interested in Python, Maths, IA & SNT ... 
+- 👀 I’m interested in Python, Maths & IA ... 
 - 🌱 I’m currently learning Python
 
 <!---
